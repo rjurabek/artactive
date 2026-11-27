@@ -1,0 +1,197 @@
+.uslug {
+    background-color: #faf8fb;
+    position: relative;
+    z-index: 0;
+    .uslug-inner {
+        padding: 68px 0 70px 0;
+        position: relative;
+    }
+    .uslug-inner-number {
+        position: absolute;
+        font-family: "Muller";
+        font-size: 200px;
+        color: #faf8fb;
+        font-weight: 900;
+        line-height: 180px;
+        text-shadow: 0 0 20px #ece9ec;
+        top: 120px;
+        left: 50px;
+        z-index: -1;
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .uslug {
+        .uslug-inner {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            padding: 100px 0 105px 0;
+        }
+        .uslug-inner-number {
+            position: absolute;
+            top: 197px;
+            left: -50px;
+            z-index: -1;
+        }
+    }
+    .uslug-inner-info {
+        flex-basis: 50%;
+    }
+}
+
+.uslug-inner-info-head {
+    @include text("Muller", 24px, none, none, #000, 500, none);
+    margin: 40px 20px;
+}
+@media only screen and (min-width: 768px) {
+    .uslug-inner-info-head {
+        margin: 53px 0 62px 0;
+        font-size: 32px;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .uslug-inner-info-head {
+        margin: 80px 0 48px 0;
+    }
+}
+.uslug-inner-info-list {
+    li {
+        position: relative;
+        &::before {
+            content: "";
+            position: absolute;
+            top: 10px;
+            left: 0;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            background-color: #5e606a;
+        }
+    }
+    @include text("OpenSans", 14px, none, none, #5e606a, 400, 24px);
+    text-indent: 8px;
+}
+.uslug-inner-slider {
+    position: relative;
+    margin-top: 39px;
+    .card {
+        img {
+            width: 100%;
+            border-radius: 10px 10px 0px 0px;
+        }
+    }
+    .card-list__text {
+        position: absolute;
+        bottom: -35px;
+        left: 0;
+        font-family: "OpenSans";
+        font-size: 13px;
+        text-transform: none;
+        text-decoration: none;
+        color: #5e606a;
+        font-weight: 400;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .uslug-inner-slider {
+        .card-list__text {
+            display: none;
+        }
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .uslug-inner-slider {
+        width: 50%;
+        .card-list__text {
+            display: block;
+            position: absolute;
+            left: 50%;
+            bottom: 17px;
+        }
+        .card {
+            img {
+                max-width: 100%;
+                width: auto;
+                margin: 100px 0;
+            }
+        }
+    }
+}
+.uslug-inner-info-ques {
+    display: none;
+}
+@media only screen and (min-width: 1170px) {
+    .uslug-inner-info-ques {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 87px;
+        padding: 36px 37px;
+        background-color: #883eca;
+        border-radius: 10px;
+        width: 85%;
+    }
+}
+.uslug-inner-ques {
+    margin-top: 120px;
+    padding: 34px 22px 30px 22px;
+    box-shadow: 0 20px 20px 0 #d0bcd1;
+    background-color: #883eca;
+    border-radius: 10px;
+}
+@media only screen and (min-width: 768px) {
+    .uslug-inner-ques {
+        margin: 0;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .uslug-inner-ques {
+        display: none;
+    }
+}
+.uslug-inner-ques-block__title {
+    font-family: "OpenSans";
+    font-size: 13px;
+    text-transform: none;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 400;
+    font-style: italic;
+}
+.uslug-inner-ques-block__head {
+    font-family: "OpenSans";
+    font-size: 16px;
+    text-transform: none;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    margin: 10px 0 32px 0;
+}
+@media only screen and (min-width: 1170px) {
+    .uslug-inner-ques-block__head {
+        margin: 0;
+    }
+}
+.uslug-inner-ques-link__el {
+    display: inline-block;
+    padding: 16px 0;
+    background-color: #fb0275;
+    font-family: "OpenSans";
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 30px;
+    width: 100%;
+    padding: 13px 0;
+    letter-spacing: 1px;
+}
+@media only screen and (min-width: 1170px) {
+    .uslug-inner-ques-link__el {
+        width: 170px;
+    }
+}

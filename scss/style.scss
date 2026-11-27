@@ -1,0 +1,138 @@
+@import"variables";
+
+
+@include font-face(MyriadPro,'../fonts/myriad/MyriadPro-Regular',400,normal);
+@include font-face(Muller,'../fonts/muller/MullerMedium',500,normal);
+@include font-face(Muller,'../fonts/muller/MullerBold',700,normal);
+@include font-face(Muller,'../fonts/muller/MullerExtraBold',800,normal);
+@include font-face(Muller,'../fonts/muller/MullerHeavy',900,normal);
+@include font-face(OpenSans,'../fonts/openSans/OpenSans-Light',300,normal);
+@include font-face(OpenSans,'../fonts/openSans/OpenSans-Italic',400,italic);
+@include font-face(OpenSans,'../fonts/openSans/OpenSans-Regular',400,normal);
+@include font-face(OpenSans,'../fonts/openSans/OpenSans-SemiBold',600,normal);
+@include font-face(OpenSans,'../fonts/openSans/OpenSans-Bold',700,normal);
+@include font-face(OpenSans,'../fonts/openSans/OpenSans-ExtraBold',800,normal);
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+html{
+    overflow-y: scroll;
+}
+
+html.noscroll{
+    width: 100%;
+    height: 100%;
+    @include position(fixed,0,null,null,0,5);
+    overflow-y: scroll;
+}
+
+.active{
+    position: relative;
+    overflow: hidden;
+    &:before{
+        content: "";
+		@include position(absolute,0,0,0,0,1);
+        background: $black;
+        opacity: 0.4;
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .active{
+        &:before{
+            content: "";
+            @include position(absolute,0,0,0,0,1);
+            background: $black;
+            opacity: 0;
+            display: none;
+        }
+    }  
+}
+
+.wrapper{
+    overflow: hidden;
+}
+
+input,
+.slick-slide,
+.slick-arrow{
+    outline: none;
+}
+
+.container{
+    max-width: 100%;
+    padding: 0 15px;
+    margin: 0 auto;
+}
+
+@include mediaQuery(min-width,768px){
+	.container{
+        max-width: 720px;
+        padding: 0;
+    }
+}
+
+@include mediaQuery(min-width,1170px){
+	.container{
+		max-width: 1140px;
+    }
+}
+
+.title {
+    font-family: "Muller";
+    font-size: 30px;
+    text-transform: none;
+    text-decoration: none;
+    color: #7f38bd;
+    font-weight: 700;
+    margin: 25px 0;
+}
+@media only screen and (min-width: 768px) {
+    .oppision {
+        position: relative;
+        &::before {
+            position: absolute;
+            content: "";
+            width: 2px;
+            height: 90px;
+            background: #7f38bd;
+            top: -70px;
+            left: 49.5%;
+            transform: translateX(-50%);
+        }
+        &::after {
+            content: "";
+            position: absolute;
+            width: 2px;
+            height: 90px;
+            background: #7f38bd;
+            top: -20px;
+            left: 50.2%;
+            transform: translateX(-50%);
+        }
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .oppision {
+        &::after{
+            left: 50%;
+        }
+    }
+}
+
+@import"header";
+@import"sxema";
+@import"uslug";
+@import"inter";
+@import"slick";
+@import"otziv";
+@import"footer";

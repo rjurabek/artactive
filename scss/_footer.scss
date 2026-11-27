@@ -1,0 +1,93 @@
+.footer {
+    iframe {
+        width: 100%;
+        height: 600px;
+        position: relative;
+    }
+}
+.footer-inner-block {
+    background: white;
+    position: relative;
+    top: 400px;
+    max-width: 290px;
+    z-index: 2;
+    padding: 45px 40px 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px 0 #cecaca;
+}
+@media only screen and (min-width: 768px) {
+    .footer-inner-block {
+        max-width: 388px;
+        padding: 66px 60px 50px 60px;
+        top: 450px;
+    }
+}
+.footer-inner-block a {
+    font-family: "OpenSans";
+    font-size: 14px;
+    text-transform: none;
+    text-decoration: none;
+    color: #000;
+    font-weight: 400;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    margin-bottom: 20px;
+}
+
+.footer-info {
+    background-color: #65269d;
+    padding: 48px 0 52px 0;
+    text-align: center;
+}
+.footer-info-block {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+@media only screen and (min-width: 768px) {
+    .footer-info-block {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+}
+.footer-info-block-link a {
+    font-family: "OpenSans";
+    font-size: 13px;
+    text-transform: none;
+    text-decoration: none;
+    color: #c3aad9;
+    font-weight: 400;
+}
+
+.footer-info-block-year {
+    font-family: "OpenSans";
+    font-size: 13px;
+    text-transform: none;
+    text-decoration: none;
+    color: #c3aad9;
+    font-weight: 400;
+    margin-top: 30px;
+}
+@media only screen and (min-width: 768px) {
+.footer-info-block-year {
+    margin-top: 0;
+}
+}
+.footer-info-block-design {
+    font-family: "OpenSans";
+    font-size: 13px;
+    text-transform: none;
+    text-decoration: none;
+    color: #c3aad9;
+    font-weight: 400;
+    display: none;
+}
+@media only screen and (min-width: 1170px) {
+    .footer-info-block-design {
+        display: block;
+    }
+}

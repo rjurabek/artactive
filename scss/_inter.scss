@@ -1,0 +1,298 @@
+.inter {
+    position: relative;
+    padding: 71px 0 251px 0;
+    height: 100%;
+    .inter-number {
+        position: absolute;
+        font-family: "Muller";
+        font-size: 200px;
+        color: #fff;
+        font-weight: 900;
+        line-height: 180px;
+        text-shadow: 0 0 20px #ece9ec;
+        top: 40px;
+        left: 50px;
+        z-index: -1;
+    }
+    .inter-inner {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        position: relative;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .inter-text {
+        flex-basis: 550px;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .inter-text {
+        position: relative;
+        top: 105px;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .inter {
+        .inter-number {
+            top: 130px;
+            right: 45%;
+            left: auto;
+        }
+        .inter-inner {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: end;
+        }
+    }
+}
+.inter-text__title {
+    @include text("Muller", 24px, none, none, #000, 500, none);
+}
+.inter-text__info {
+    margin: 37px 0 43px 0;
+    @include text("OpenSans", 14px, none, none, #5e606a, 400, 24px);
+}
+@media only screen and (min-width: 1170px) {
+    .inter-text__info {
+        margin: 37px 0 60px 0;
+    }
+}
+.inter-text__link {
+    width: 100%;
+    display: inline-block;
+    padding: 16px 0;
+    background-color: #fb0275;
+    font-family: "OpenSans";
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 30px;
+}
+@media only screen and (min-width: 768px) {
+    .inter-text__link {
+        width: 250px;
+    }
+}
+.inter-photo {
+    position: absolute;
+    right: 0;
+    bottom: -199px;
+    z-index: -1;
+
+    .inter-photo__d2,
+    .inter-photo__d3 {
+        display: none;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .inter-photo {
+        bottom: -330px;
+        .inter-photo__d2 {
+            display: block;
+        }
+        .inter-photo__d1,
+        .inter-photo__d3 {
+            display: none;
+        }
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .inter-photo {
+        position: absolute;
+        bottom: -540px;
+        left: -272px;
+        z-index: -1;
+
+        .inter-photo__d3 {
+            display: block;
+            max-width: 100%;
+        }
+        .inter-photo__d1,
+        .inter-photo__d2 {
+            display: none;
+        }
+    }
+}
+
+// poligraf
+
+.poligraf {
+    background: #faf8fb;
+}
+@media only screen and (min-width: 768px) {
+    .poligraf {
+        margin-top: 150px;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .poligraf {
+        margin-top: 350px;
+    }
+}
+.poligraf-inner {
+    position: relative;
+    padding: 70px 0 60px 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+@media only screen and (min-width: 768px) {
+    .poligraf-inner {
+        padding: 110px 0 118px 0;
+    }
+}
+.poligraf-inner-number {
+    font-family: "Muller";
+    font-size: 200px;
+    text-transform: none;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 900;
+    line-height: 180px;
+    text-shadow: 0 0 20px #ece9ec;
+    color: #faf8fb;
+    position: absolute;
+    top: 39px;
+    left: 36px;
+    z-index: 1;
+}
+@media only screen and (min-width: 768px) {
+    .poligraf-inner-number {
+        top: 62px;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .poligraf-inner-number {
+        position: absolute;
+        top: 151px;
+        left: -60px;
+        z-index: 1;
+    }
+}
+.poligraf-inner-info {
+    flex-basis: 100%;
+}
+@media only screen and (min-width: 1170px) {
+    .poligraf-inner-info {
+        flex-basis: 46%;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .poligraf-inner-photo {
+        flex-basis: 60%;
+        margin-left: 35px;
+        order: 1;
+    }
+    .poligraf-inner-form {
+        flex-basis: 35%;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .poligraf-inner-photo {
+        flex-basis: 50%;
+        order: 0;
+    }
+    .poligraf-inner-form {
+        flex-basis: 70%;
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            input {
+                flex-basis: 30%;
+            }
+        }
+    }
+}
+.poligraf-inner-info__head {
+    position: relative;
+    z-index: 2;
+    font-family: "Muller";
+    font-size: 24px;
+    text-transform: none;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    margin-bottom: 50px;
+}
+@media only screen and (min-width: 768px) {
+    .poligraf-inner-info__head {
+        font-size: 32px;
+        max-width: 440px;
+    }
+}
+.poligraf-inner-info-text {
+    font-family: "OpenSans";
+    font-size: 14px;
+    text-transform: none;
+    text-decoration: none;
+    color: #5e606a;
+    font-weight: 400;
+    line-height: 24px;
+
+    p:nth-child(2) {
+        margin-top: 24px;
+    }
+}
+.poligraf-inner-photo {
+    margin-top: 20px;
+    img {
+        max-width: 100%;
+    }
+}
+
+.poligraf-inner-form {
+    font-family: "OpenSans";
+    font-size: 16px;
+    font-weight: 400;
+    font-style: italic;
+    line-height: 30.1px;
+}
+
+.poligraf-inner-form__text {
+    font-family: "OpenSans";
+    max-width: 200px;
+    font-size: 20px;
+    margin-bottom: 21px;
+    font-weight: 400;
+    color: black;
+    font-style: italic;
+    line-height: 30.1px;
+}
+.poligraf-inner-form__in {
+    padding: 9px 15px;
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #cccccc;
+    font-family: "OpenSans";
+    font-size: 14px;
+    text-transform: none;
+    text-decoration: none;
+    color: #9598a3;
+    font-weight: 400;
+}
+.poligraf-inner-form__sub {
+    width: 100%;
+    display: inline-block;
+    padding: 16px 0;
+    background-color: #fb0275;
+    font-family: "OpenSans";
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 30px;
+    border: none;
+    margin-top: 30px;
+}

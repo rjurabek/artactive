@@ -1,0 +1,237 @@
+@media only screen and (min-width: 768px) {
+    .otziv-container {
+        max-width: 720px;
+        margin: 0 auto;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .otziv-container {
+        max-width: 100%;
+        margin: 0 auto;
+    }
+}
+
+.otziv-slider-block {
+    margin: 10px 5px;
+    padding: 60px 20px 52px 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px 0 #cecaca;
+}
+@media only screen and (min-width: 768px) {
+    .otziv-slider-block {
+        padding: 62px 65px 59px 64px;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .otziv-slider-block-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: center;
+    }
+}
+.otziv-slider-block-inner-photo {
+    img {
+        max-width: 100%;
+        margin: 0 auto;
+        margin-bottom: 60px;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .otziv-slider-block-inner-photo {
+        flex-basis: 25%;
+        margin-right: 20px;
+        img {
+            margin-bottom: 0;
+        }
+    }
+    .otziv-slider-block-inner-info {
+        flex-basis: 70%;
+    }
+}
+.otziv-slider-block-inner-info__text {
+    font-family: "OpenSans";
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 25px;
+}
+.otziv-slider-block-inner-info__name {
+    margin-top: 45px;
+    font-family: "OpenSans";
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 30.1px;
+}
+@media only screen and (min-width: 768px) {
+    .otziv-slider-block-inner-info__name {
+        margin-top: 9px;
+    }
+}
+.otziv-slider-block-inner-info__link {
+    font-family: "OpenSans";
+    font-size: 14px;
+    text-transform: none;
+    text-decoration: none;
+    color: #50a2e2;
+    font-weight: 600;
+}
+
+//faq
+
+.faq {
+    margin-top: 80px;
+}
+
+@media only screen and (min-width: 1170px) {
+    .faq-inner {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+    }
+    .faq-inner-title {
+        flex-basis: 100%;
+        margin-bottom: 40px;
+    }
+    .faq-inner-block {
+        flex-basis: 47%;
+    }
+    .faq-inner-block_ls {
+        flex-basis: 47%;
+    }
+    .faq-inner-form {
+        flex-basis: 100%;
+    }
+}
+.faq-inner-block-el {
+    margin-bottom: 22px;
+}
+.faq-inner-block-el-head {
+    font-family: "OpenSans";
+    font-size: 20px;
+    text-transform: none;
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+}
+
+.faq-inner-block-el-text {
+    font-family: " OpenSans";
+    font-size: 14px;
+    text-transform: none;
+    text-decoration: none;
+    color: #5e606a;
+    font-weight: 400;
+    line-height: 24px;
+    margin-top: 25px;
+}
+
+.faq-inner-form {
+    flex-basis: 100%;
+    margin-top: 40px;
+    padding: 45px 21px 56px 23px;
+    background-color: #883eca;
+    border-radius: 10px;
+    box-shadow: 0 20px 20px 0 #d0bcd1;
+    position: relative;
+    overflow: hidden;
+
+    &::before {
+        content: "";
+        position: absolute;
+        width: 170px;
+        height: 150px;
+        background: url(../images/formCircle.png) no-repeat;
+        background-size: 100% 100%;
+        top: -37px;
+        right: -67px;
+    }
+}
+@media only screen and (min-width: 768px) {
+    .faq-inner-form {
+        
+        &::before {
+            width: 240px;
+            height: 235px;
+            top: -56px;
+            right: -14px;
+        }
+        form {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            align-items: center;
+            input {
+                flex-basis: 30%;
+            }
+        }
+    }
+
+}
+@media only screen and (min-width: 1170px) {
+    .faq-inner-form {
+        &::before {
+            top: 0;
+            right: auto;
+        }
+    }
+
+.faq-inner-form-in{
+    width: 75%;
+    position: relative;
+    left: 280px;
+}
+}
+.faq-inner-form-in__title {
+    font-family: "OpenSans";
+    font-size: 16px;
+    text-transform: none;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 400;
+    font-style: italic;
+}
+.faq-inner-form-in__text {
+    font-family: "OpenSans";
+    font-size: 20px;
+    text-transform: none;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+}
+
+.faq-inner-form-in__in {
+    padding: 9px 15px;
+    width: 100%;
+    margin-top: 20px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    font-family: "OpenSans";
+    font-size: 14px;
+    text-transform: none;
+    text-decoration: none;
+    color: white;
+    font-weight: 400;
+    &::placeholder {
+        color: white;
+    }
+}
+
+.faq-inner-form-in__sub {
+    width: 100%;
+    display: inline-block;
+    padding: 16px 0;
+    background-color: #fb0275;
+    font-family: "OpenSans";
+    font-size: 16px;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: #fff;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    border-radius: 30px;
+    z-index: 2;
+    border: none;
+    margin-top: 40px;
+}

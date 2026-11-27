@@ -1,0 +1,185 @@
+@media only screen and (min-width: 768px) {
+    .sxema {
+        padding: 51px 0 135px 0;
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .sxema {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        padding: 105px 0 133px 0;
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .sxema-info {
+        flex-basis: 50%;
+        order: 1;
+    }
+}
+
+.sxema-info-text {
+    margin-bottom: 25px;
+    p {
+        margin-top: 25px;
+        font-family: "OpenSans";
+        font-size: 14px;
+        text-transform: none;
+        text-decoration: none;
+        color: #5e606a;
+        font-weight: 400;
+        line-height: 24px;
+    }
+}
+
+.sxema-info__head {
+    font-family: "Muller";
+    font-size: 24px;
+    text-transform: none;
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+    margin: 25px 0 35px 0;
+}
+
+.sxema-photo {
+    min-height: 719px;
+}
+
+@media only screen and (min-width: 768px) {
+    .sxema-photo {
+        position: relative;
+        min-height: 505px;
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .sxema-photo {
+        position: relative;
+        min-height: 540px;
+        flex-basis: 50%;
+    }
+}
+
+.sxema-photo-inner {
+    position: relative;
+    max-width: 100%;
+    max-height: auto;
+    margin: 0 auto;
+}
+
+.sxema-photo-inner-block {
+    position: absolute;
+    p {
+        font-family: "Muller";
+        font-size: 13px;
+        text-transform: none;
+        text-decoration: none;
+        color: #5e606a;
+        font-weight: 400;
+        line-height: 18px;
+        text-align: center;
+        z-index: 2;
+        margin-top: 6px;
+        max-width: 125px;
+    }
+    &:nth-child(1) {
+        top: 35px;
+        left: 81px;
+    }
+    &:nth-child(2) {
+        top: 230px;
+        right: -5px;
+    }
+    &:nth-child(3) {
+        top: 325px;
+        left: 0;
+    }
+    &:nth-child(4) {
+        top: 565px;
+        left: 80px;
+    }
+}
+
+@media only screen and (min-width: 768px) {
+    .sxema-photo-inner-block {
+        position: absolute;
+        &:nth-child(1) {
+            top: 45px;
+            left: 167px;
+        }
+        &:nth-child(2) {
+            top: 140px;
+            right: 0;
+        }
+        &:nth-child(3) {
+            top: 225px;
+            left: 0;
+        }
+        &:nth-child(4) {
+            top: 345px;
+            left: 375px;
+        }
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .sxema-photo-inner-block {
+        position: absolute;
+        &:nth-child(1) {
+            top: 10px;
+            left: 162px;
+        }
+        &:nth-child(2) {
+            top: 140px;
+            right: 0;
+        }
+        &:nth-child(3) {
+            top: 187px;
+            left: -7px;
+        }
+        &:nth-child(4) {
+            top: 360px;
+            left: 210px;
+        }
+    }
+}
+
+.sxema-photo-inner__lm {
+    position: relative;
+    top: 115px;
+    left: 96px;
+}
+
+.sxema-photo-inner__lt,
+.sxema-photo-inner__ld {
+    display: none;
+}
+
+@media only screen and (min-width: 768px) {
+    .sxema-photo-inner__lt {
+        display: block;
+        position: relative;
+        top: 101px;
+        left: 86px;
+    }
+    .sxema-photo-inner__lm,
+    .sxema-photo-inner__ld {
+        display: none;
+    }
+}
+
+@media only screen and (min-width: 1170px) {
+    .sxema-photo-inner__lm,
+    .sxema-photo-inner__lt {
+        display: none;
+    }
+
+    .sxema-photo-inner__ld {
+        display: block;
+        position: absolute;
+        top: 76px;
+        left: 108px;
+    }
+}

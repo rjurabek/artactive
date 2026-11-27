@@ -1,0 +1,80 @@
+.slick-next {
+    position: absolute;
+    background: url(../images/arrowNext.png) no-repeat;
+    background-size: 100% 100%;
+    width: 90px;
+    height: 14px;
+    border: none;
+    bottom: -70px;
+    z-index: 2;
+    left: 60%;
+}
+.slick-prev {
+    position: absolute;
+    background: url(../images/arrowPrev.png) no-repeat;
+    background-size: 100% 100%;
+    width: 90px;
+    height: 14px;
+    border: none;
+    bottom: -70px;
+    right: 60%;
+    z-index: 2;
+}
+
+@media only screen and (min-width: 768px) {
+    .uslug {
+        .slick-next {
+            bottom: 20px;
+            left: 20%;
+        }
+        .slick-prev {
+            bottom: 20px;
+            right: 84%;
+        }
+    }
+}
+@media only screen and (min-width: 1170px) {
+    .uslug {
+        .slick-next {
+            left: 25%;
+        }
+    }
+}
+
+.otziv{
+    .slick-next {
+        bottom: -40px;
+    }
+    .slick-prev {
+        bottom: -40px;
+    }
+}
+@media only screen and (min-width: 768px) {
+
+    .otziv{
+        .slick-next {
+            bottom: -40px;
+            left:20%;
+            right: auto;
+        }
+        .slick-prev {
+            bottom: -40px;
+            left:1%;
+            right: auto;
+        }
+    }
+}
+@media only screen and (min-width: 1024px) {
+    .otziv{
+        .slick-next {
+            bottom: -40px;
+            left:29%;
+            right: auto;
+        }
+        .slick-prev {
+            bottom: -40px;
+            left:19%;
+            right: auto;
+        }
+    }
+}
